@@ -53,9 +53,6 @@ const Index = () => {
         <div className="container mx-auto flex h-16 items-center justify-between px-4">
           <div className="flex items-center gap-3">
             <Logo size="md" />
-            <span className="font-display text-lg font-bold text-foreground">
-              KenneDyne<span className="text-primary"> Spot</span>
-            </span>
           </div>
           <div className="flex items-center gap-2">
             <ThemeToggle />
