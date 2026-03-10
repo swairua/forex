@@ -50,7 +50,7 @@ const Index = () => {
     <div className="min-h-screen bg-background text-foreground">
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 border-b border-slate-800 bg-slate-900/90 dark:border-border/50 dark:bg-background/80 backdrop-blur-xl">
-        <div className="container mx-auto flex h-16 items-center justify-between px-4">
+        <div className="container mx-auto flex h-28 items-center justify-between px-4">
           <div className="flex items-center gap-3">
             <Logo size="lg" />
           </div>
@@ -66,7 +66,7 @@ const Index = () => {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="relative overflow-hidden pt-40 pb-16 md:pt-48 md:pb-24">
         {/* Background decoration */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute top-20 left-1/4 h-72 w-72 rounded-full bg-primary/10 blur-[120px]" />
@@ -324,31 +324,31 @@ const Index = () => {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-border/50 bg-background py-10">
+      <footer className="border-t border-slate-800 bg-slate-900/90 dark:border-border/50 dark:bg-background py-10">
         <div className="container mx-auto px-4">
           <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
             <div>
               <div className="flex items-center gap-2">
                 <Logo size="sm" />
-                <span className="font-display font-bold text-foreground">
+                <span className="font-display font-bold text-white dark:text-foreground">
                   KenneDyne<span className="text-primary"> Spot</span>
                 </span>
               </div>
-              <p className="mt-3 text-xs text-muted-foreground">
+              <p className="mt-3 text-xs text-gray-300 dark:text-muted-foreground">
                 Forex-focused educational community for aspiring traders.
               </p>
             </div>
 
             <div>
-              <h4 className="font-display text-sm font-semibold">Resources</h4>
+              <h4 className="font-display text-sm font-semibold text-white dark:text-foreground">Resources</h4>
               <ul className="mt-3 space-y-2">
                 <li>
-                  <a href={LINKS.startLearning} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <a href={LINKS.startLearning} target="_blank" rel="noopener noreferrer" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Start Learning
                   </a>
                 </li>
                 <li>
-                  <a href={LINKS.accessTools} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <a href={LINKS.accessTools} target="_blank" rel="noopener noreferrer" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Learning Tools
                   </a>
                 </li>
@@ -356,20 +356,20 @@ const Index = () => {
             </div>
 
             <div>
-              <h4 className="font-display text-sm font-semibold">Legal</h4>
+              <h4 className="font-display text-sm font-semibold text-white dark:text-foreground">Legal</h4>
               <ul className="mt-3 space-y-2">
                 <li>
-                  <Link to="/privacy-policy" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <Link to="/privacy-policy" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Privacy Policy
                   </Link>
                 </li>
                 <li>
-                  <Link to="/terms-of-service" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <Link to="/terms-of-service" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Terms of Service
                   </Link>
                 </li>
                 <li>
-                  <Link to="/risk-disclosure" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <Link to="/risk-disclosure" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Risk Disclosure
                   </Link>
                 </li>
@@ -377,10 +377,10 @@ const Index = () => {
             </div>
 
             <div>
-              <h4 className="font-display text-sm font-semibold">Contact</h4>
+              <h4 className="font-display text-sm font-semibold text-white dark:text-foreground">Contact</h4>
               <ul className="mt-3 space-y-2">
                 <li>
-                  <a href="https://kennedynespot.com" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <a href="https://kennedynespot.com" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     kennedynespot.com
                   </a>
                 </li>
@@ -388,8 +388,8 @@ const Index = () => {
             </div>
           </div>
 
-          <div className="mt-8 border-t border-border/50 pt-6 text-center">
-            <p className="text-xs text-muted-foreground">
+          <div className="mt-8 border-t border-slate-700 dark:border-border/50 pt-6 text-center">
+            <p className="text-xs text-gray-300 dark:text-muted-foreground">
               © {new Date().getFullYear()} KenneDyne Spot. All rights reserved. This website is for educational purposes only.
             </p>
           </div>
