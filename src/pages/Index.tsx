@@ -52,7 +52,7 @@ const Index = () => {
       <nav className="fixed top-0 left-0 right-0 z-50 border-b border-slate-800 bg-slate-900/90 dark:border-border/50 dark:bg-background/80 backdrop-blur-xl">
         <div className="container mx-auto flex h-16 items-center justify-between px-4">
           <div className="flex items-center gap-3">
-            <Logo size="md" />
+            <Logo size="lg" />
           </div>
           <div className="flex items-center gap-2">
             <ThemeToggle />
