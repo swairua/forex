@@ -79,13 +79,13 @@ const Index = () => {
           </motion.div>
 
           <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0}>
-            <span className="inline-block rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
+            <span className="inline-block rounded-full border border-primary/30 bg-primary/10 dark:bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary dark:text-primary">
               Structured Forex Education & Trading Community
             </span>
           </motion.div>
 
           <motion.h1
-            className="mx-auto mt-6 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight md:text-6xl"
+            className="mx-auto mt-6 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight md:text-6xl text-slate-900 dark:text-foreground"
             initial="hidden" animate="visible" variants={fadeUp} custom={1}
           >
             Learn Forex with a{" "}
@@ -95,7 +95,7 @@ const Index = () => {
           </motion.h1>
 
           <motion.p
-            className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl"
+            className="mx-auto mt-6 max-w-2xl text-lg text-slate-700 dark:text-muted-foreground md:text-xl"
             initial="hidden" animate="visible" variants={fadeUp} custom={2}
           >
             A forex-focused educational community designed for beginners and intermediate traders
@@ -103,7 +103,7 @@ const Index = () => {
           </motion.p>
 
           <motion.p
-            className="mx-auto mt-4 max-w-xl text-base text-muted-foreground"
+            className="mx-auto mt-4 max-w-xl text-base text-slate-700 dark:text-muted-foreground"
             initial="hidden" animate="visible" variants={fadeUp} custom={3}
           >
             Learn how currency markets work, risk management principles, trading psychology,
