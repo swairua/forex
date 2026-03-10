@@ -75,7 +75,7 @@ const Index = () => {
 
         <div className="container relative mx-auto px-4 text-center">
           <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0} className="flex justify-center mb-6">
-            <div className="bg-slate-900/20 dark:bg-transparent rounded-2xl p-8">
+            <div className="bg-slate-900/20 dark:bg-slate-800/30 rounded-2xl p-8">
               <Logo size="xl" />
             </div>
           </motion.div>
