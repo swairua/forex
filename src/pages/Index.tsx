@@ -328,12 +328,7 @@ const Index = () => {
         <div className="container mx-auto px-4">
           <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
             <div>
-              <div className="flex items-center gap-2">
-                <Logo size="sm" />
-                <span className="font-display font-bold text-white dark:text-foreground">
-                  KenneDyne<span className="text-primary"> Spot</span>
-                </span>
-              </div>
+              <Logo size="md" />
               <p className="mt-3 text-xs text-gray-300 dark:text-muted-foreground">
                 Forex-focused educational community for aspiring traders.
               </p>
