@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { ThemeToggle } from "@/components/ThemeToggle";
+import { Logo } from "@/components/Logo";
 import heroImage from "@/assets/hero-trading.jpg";
 
 const LINKS = {
@@ -51,9 +52,7 @@ const Index = () => {
       <nav className="fixed top-0 left-0 right-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
         <div className="container mx-auto flex h-16 items-center justify-between px-4">
           <div className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary font-display text-sm font-bold text-primary-foreground">
-              KS
-            </div>
+            <Logo variant="icon" size="md" />
             <span className="font-display text-lg font-bold text-foreground">
               KenneDyne<span className="text-primary"> Spot</span>
             </span>
@@ -78,6 +77,10 @@ const Index = () => {
         </div>
 
         <div className="container relative mx-auto px-4 text-center">
+          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0} className="flex justify-center mb-4">
+            <Logo variant="full" size="lg" className="h-16 w-16" />
+          </motion.div>
+
           <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0}>
             <span className="inline-block rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
               Structured Forex Education & Trading Community
@@ -329,9 +332,7 @@ const Index = () => {
           <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
             <div>
               <div className="flex items-center gap-2">
-                <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary font-display text-xs font-bold text-primary-foreground">
-                  KS
-                </div>
+                <Logo variant="icon" size="sm" />
                 <span className="font-display font-bold text-foreground">
                   KenneDyne<span className="text-primary"> Spot</span>
                 </span>
