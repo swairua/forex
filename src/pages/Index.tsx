@@ -51,8 +51,8 @@ const Index = () => {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
         <div className="container mx-auto flex h-16 items-center justify-between px-4">
-          <div className="flex items-center gap-2">
-            <Logo variant="icon" size="md" />
+          <div className="flex items-center gap-3">
+            <Logo size="md" />
             <span className="font-display text-lg font-bold text-foreground">
               KenneDyne<span className="text-primary"> Spot</span>
             </span>
@@ -77,8 +77,8 @@ const Index = () => {
         </div>
 
         <div className="container relative mx-auto px-4 text-center">
-          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0} className="flex justify-center mb-4">
-            <Logo variant="full" size="lg" className="h-16 w-16" />
+          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0} className="flex justify-center mb-6">
+            <Logo size="xl" />
           </motion.div>
 
           <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0}>
@@ -332,7 +332,7 @@ const Index = () => {
           <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
             <div>
               <div className="flex items-center gap-2">
-                <Logo variant="icon" size="sm" />
+                <Logo size="sm" />
                 <span className="font-display font-bold text-foreground">
                   KenneDyne<span className="text-primary"> Spot</span>
                 </span>
