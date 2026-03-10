@@ -1,0 +1,29 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#0F172A" stroke="#3B82F6" stroke-width="2"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="trendGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Currency symbols background -->
+  <text x="30" y="85" font-size="24" font-weight="bold" fill="#3B82F6" opacity="0.3">$</text>
+  <text x="155" y="125" font-size="24" font-weight="bold" fill="#06B6D4" opacity="0.3">€</text>
+  
+  <!-- Trending chart lines -->
+  <polyline points="50,130 65,115 80,120 95,100 110,110 125,85 140,90" stroke="url(#trendGradient)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Accent accent element -->
+  <circle cx="140" cy="90" r="4" fill="url(#accentGradient)"/>
+  
+  <!-- Center mark/indicator -->
+  <circle cx="100" cy="100" r="3" fill="#3B82F6"/>
+</svg>
