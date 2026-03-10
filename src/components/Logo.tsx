@@ -1,3 +1,4 @@
+import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 
 interface LogoProps {
@@ -6,6 +7,7 @@ interface LogoProps {
 }
 
 export const Logo = ({ size = "md", className = "" }: LogoProps) => {
+  const { theme, systemTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -19,8 +21,13 @@ export const Logo = ({ size = "md", className = "" }: LogoProps) => {
     xl: "h-32 w-auto",
   };
 
-  // KenneDyne Spot brand logo
-  const logoSrc = "https://cdn.builder.io/api/v1/image/assets%2Fd476f7d214e64b3786cf9571f2fca601%2Fa17ffa705b254dc9a91abfe7f3474338?format=webp&width=800&height=1200";
+  // Determine the actual theme being used
+  const currentTheme = theme === "system" ? systemTheme : theme;
+
+  // Use white logo for dark theme, black logo for light theme
+  const logoSrc = currentTheme === "dark"
+    ? "https://cdn.builder.io/api/v1/image/assets%2Fd476f7d214e64b3786cf9571f2fca601%2F9e78c34f228749bc89676fcad48192e6?format=webp&width=800&height=1200"
+    : "https://cdn.builder.io/api/v1/image/assets%2Fd476f7d214e64b3786cf9571f2fca601%2F54032416e3524160b4e2686049b42e2e?format=webp&width=800&height=1200";
 
   if (!mounted) {
     return (
