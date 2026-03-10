@@ -49,13 +49,10 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 border-b border-border/50 bg-background/80 backdrop-blur-xl">
-        <div className="container mx-auto flex h-16 items-center justify-between px-4">
-          <div className="flex items-center gap-2">
-            <Logo variant="icon" size="md" />
-            <span className="font-display text-lg font-bold text-foreground">
-              KenneDyne<span className="text-primary"> Spot</span>
-            </span>
+      <nav className="fixed top-0 left-0 right-0 z-50 border-b border-slate-950 bg-slate-950 dark:border-slate-950 dark:bg-slate-950 backdrop-blur-xl">
+        <div className="container mx-auto flex h-28 items-center justify-between px-4">
+          <div className="flex items-center gap-3">
+            <Logo size="lg" />
           </div>
           <div className="flex items-center gap-2">
             <ThemeToggle />
@@ -69,7 +66,7 @@ const Index = () => {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden pt-32 pb-16 md:pt-40 md:pb-24">
+      <section className="relative overflow-hidden pt-40 pb-16 md:pt-48 md:pb-24">
         {/* Background decoration */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute top-20 left-1/4 h-72 w-72 rounded-full bg-primary/10 blur-[120px]" />
@@ -77,18 +74,20 @@ const Index = () => {
         </div>
 
         <div className="container relative mx-auto px-4 text-center">
-          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0} className="flex justify-center mb-4">
-            <Logo variant="full" size="lg" className="h-16 w-16" />
+          <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0} className="flex justify-center mb-6">
+            <div className="bg-slate-900/20 dark:bg-slate-800/30 rounded-2xl p-8">
+              <Logo size="xl" />
+            </div>
           </motion.div>
 
           <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={0}>
-            <span className="inline-block rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
+            <span className="inline-block rounded-full border border-primary/30 bg-primary/10 dark:bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary dark:text-primary">
               Structured Forex Education & Trading Community
             </span>
           </motion.div>
 
           <motion.h1
-            className="mx-auto mt-6 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight md:text-6xl"
+            className="mx-auto mt-6 max-w-3xl font-display text-4xl font-bold leading-tight tracking-tight md:text-6xl text-slate-900 dark:text-foreground"
             initial="hidden" animate="visible" variants={fadeUp} custom={1}
           >
             Learn Forex with a{" "}
@@ -98,7 +97,7 @@ const Index = () => {
           </motion.h1>
 
           <motion.p
-            className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground md:text-xl"
+            className="mx-auto mt-6 max-w-2xl text-lg text-slate-700 dark:text-muted-foreground md:text-xl"
             initial="hidden" animate="visible" variants={fadeUp} custom={2}
           >
             A forex-focused educational community designed for beginners and intermediate traders
@@ -106,7 +105,7 @@ const Index = () => {
           </motion.p>
 
           <motion.p
-            className="mx-auto mt-4 max-w-xl text-base text-muted-foreground"
+            className="mx-auto mt-4 max-w-xl text-base text-slate-700 dark:text-muted-foreground"
             initial="hidden" animate="visible" variants={fadeUp} custom={3}
           >
             Learn how currency markets work, risk management principles, trading psychology,
@@ -327,31 +326,26 @@ const Index = () => {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-border/50 bg-background py-10">
+      <footer className="border-t border-slate-800 bg-slate-900/90 dark:border-border/50 dark:bg-background py-10">
         <div className="container mx-auto px-4">
           <div className="grid gap-8 sm:grid-cols-2 md:grid-cols-4">
             <div>
-              <div className="flex items-center gap-2">
-                <Logo variant="icon" size="sm" />
-                <span className="font-display font-bold text-foreground">
-                  KenneDyne<span className="text-primary"> Spot</span>
-                </span>
-              </div>
-              <p className="mt-3 text-xs text-muted-foreground">
+              <Logo size="md" />
+              <p className="mt-3 text-xs text-gray-300 dark:text-muted-foreground">
                 Forex-focused educational community for aspiring traders.
               </p>
             </div>
 
             <div>
-              <h4 className="font-display text-sm font-semibold">Resources</h4>
+              <h4 className="font-display text-sm font-semibold text-white dark:text-foreground">Resources</h4>
               <ul className="mt-3 space-y-2">
                 <li>
-                  <a href={LINKS.startLearning} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <a href={LINKS.startLearning} target="_blank" rel="noopener noreferrer" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Start Learning
                   </a>
                 </li>
                 <li>
-                  <a href={LINKS.accessTools} target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <a href={LINKS.accessTools} target="_blank" rel="noopener noreferrer" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Learning Tools
                   </a>
                 </li>
@@ -359,20 +353,20 @@ const Index = () => {
             </div>
 
             <div>
-              <h4 className="font-display text-sm font-semibold">Legal</h4>
+              <h4 className="font-display text-sm font-semibold text-white dark:text-foreground">Legal</h4>
               <ul className="mt-3 space-y-2">
                 <li>
-                  <Link to="/privacy-policy" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <Link to="/privacy-policy" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Privacy Policy
                   </Link>
                 </li>
                 <li>
-                  <Link to="/terms-of-service" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <Link to="/terms-of-service" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Terms of Service
                   </Link>
                 </li>
                 <li>
-                  <Link to="/risk-disclosure" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <Link to="/risk-disclosure" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     Risk Disclosure
                   </Link>
                 </li>
@@ -380,10 +374,10 @@ const Index = () => {
             </div>
 
             <div>
-              <h4 className="font-display text-sm font-semibold">Contact</h4>
+              <h4 className="font-display text-sm font-semibold text-white dark:text-foreground">Contact</h4>
               <ul className="mt-3 space-y-2">
                 <li>
-                  <a href="https://kennedynespot.com" target="_blank" rel="noopener noreferrer" className="text-xs text-muted-foreground transition-colors hover:text-primary">
+                  <a href="https://kennedynespot.com" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-300 dark:text-muted-foreground transition-colors hover:text-primary">
                     kennedynespot.com
                   </a>
                 </li>
@@ -391,8 +385,8 @@ const Index = () => {
             </div>
           </div>
 
-          <div className="mt-8 border-t border-border/50 pt-6 text-center">
-            <p className="text-xs text-muted-foreground">
+          <div className="mt-8 border-t border-slate-700 dark:border-border/50 pt-6 text-center">
+            <p className="text-xs text-gray-300 dark:text-muted-foreground">
               © {new Date().getFullYear()} KenneDyne Spot. All rights reserved. This website is for educational purposes only.
             </p>
           </div>
